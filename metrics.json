@@ -1,0 +1,106 @@
+{
+  "accuracy": 0.963,
+  "precision": 0.7927272727272727,
+  "recall": 0.9276595744680851,
+  "f1_score": 0.8549019607843137,
+  "confusion_matrix": [
+    [
+      1708,
+      57
+    ],
+    [
+      17,
+      218
+    ]
+  ],
+  "feature_importance": [
+    {
+      "feature": "is_https",
+      "importance": 0.17084348478934053
+    },
+    {
+      "feature": "entropy",
+      "importance": 0.1561080607309395
+    },
+    {
+      "feature": "dom_len",
+      "importance": 0.11485054477422858
+    },
+    {
+      "feature": "digit_ratio",
+      "importance": 0.0780442201806286
+    },
+    {
+      "feature": "path_len",
+      "importance": 0.07785161481362449
+    },
+    {
+      "feature": "digit_cnt",
+      "importance": 0.07072790993442023
+    },
+    {
+      "feature": "url_len",
+      "importance": 0.058040552966373456
+    },
+    {
+      "feature": "spec_ratio",
+      "importance": 0.05787930081779256
+    },
+    {
+      "feature": "letter_cnt",
+      "importance": 0.03750249324967607
+    },
+    {
+      "feature": "dash_cnt",
+      "importance": 0.037436745350059246
+    },
+    {
+      "feature": "letter_ratio",
+      "importance": 0.03431782998939192
+    },
+    {
+      "feature": "subdom_cnt",
+      "importance": 0.03218155302190667
+    },
+    {
+      "feature": "dot_cnt",
+      "importance": 0.02697546317863326
+    },
+    {
+      "feature": "special_cnt",
+      "importance": 0.01876678356182789
+    },
+    {
+      "feature": "slash_cnt",
+      "importance": 0.016623714113503614
+    },
+    {
+      "feature": "tld_len",
+      "importance": 0.01138542976945842
+    },
+    {
+      "feature": "under_cnt",
+      "importance": 0.0001536380967654953
+    },
+    {
+      "feature": "query_len",
+      "importance": 0.00014406282127421344
+    },
+    {
+      "feature": "qm_cnt",
+      "importance": 0.00012687469526007626
+    },
+    {
+      "feature": "eq_cnt",
+      "importance": 3.9723144895206814e-05
+    },
+    {
+      "feature": "is_ip",
+      "importance": 0.0
+    },
+    {
+      "feature": "amp_cnt",
+      "importance": 0.0
+    }
+  ]
+}
